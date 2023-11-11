@@ -1,6 +1,6 @@
 ##  🗣️ Feedback 
 
-* 
+* Mijn onderbouwing waarom ik heb gekozen voor het framework Remix was niet zo sterk (goed). Volgende keer beter mijn keuze onderbouwen.
 * 
 
 ## Presentatie tech stack 👩🏽‍🏫
