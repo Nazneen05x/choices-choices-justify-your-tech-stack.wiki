@@ -1,7 +1,7 @@
 ##  🗣️ Feedback 
 
 * Mijn onderbouwing waarom ik heb gekozen voor het framework Remix was niet zo sterk (goed). Volgende keer beter mijn keuze onderbouwen.
-* 
+* Vergelijking tussen Svelte (sveltekit) en Remix miste in mijn presentatie. Volgende keer wanneer ik weer een presentatie geef over een onderwerp, een vergelijking  implementeren in mijn presentatie en erover praten.  
 
 ## Presentatie tech stack 👩🏽‍🏫
 
