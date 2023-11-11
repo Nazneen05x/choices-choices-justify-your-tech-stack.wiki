@@ -1,1 +1,14 @@
 ## Presentatie tech stack 👩🏽‍🏫
+
+<img width="700" alt="Scherm­afbeelding 2023-11-11 om 01 53 34" src="https://github.com/Nazneen05x/choices-choices-justify-your-tech-stack/assets/112861261/79a0d82a-eec2-4c93-b4cc-cdd229da7b24">
+
+<img width="700" alt="Scherm­afbeelding 2023-11-11 om 01 53 49" src="https://github.com/Nazneen05x/choices-choices-justify-your-tech-stack/assets/112861261/69f0559f-9781-493b-bc98-4ca4ceaac027">
+
+<img width="700" alt="Scherm­afbeelding 2023-11-11 om 01 54 36" src="https://github.com/Nazneen05x/choices-choices-justify-your-tech-stack/assets/112861261/057b2025-0661-4e0e-b8f2-eac828d04c35">
+
+<img width="700" alt="Scherm­afbeelding 2023-11-11 om 01 54 48" src="https://github.com/Nazneen05x/choices-choices-justify-your-tech-stack/assets/112861261/97fd2abc-01de-440e-8b76-b697fb2f9f8b">
+
+
+<img width="700" alt="Scherm­afbeelding 2023-11-11 om 01 55 02" src="https://github.com/Nazneen05x/choices-choices-justify-your-tech-stack/assets/112861261/d7e2a28c-9474-43c2-9194-80327b1cd0df">
+
+
