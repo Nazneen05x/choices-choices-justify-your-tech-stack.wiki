@@ -11,4 +11,5 @@
 
 <img width="700" alt="Scherm­afbeelding 2023-11-11 om 01 55 02" src="https://github.com/Nazneen05x/choices-choices-justify-your-tech-stack/assets/112861261/d7e2a28c-9474-43c2-9194-80327b1cd0df">
 
+<img width="700" alt="Scherm­afbeelding 2023-11-11 om 01 58 36" src="https://github.com/Nazneen05x/choices-choices-justify-your-tech-stack/assets/112861261/cb0238eb-d173-48aa-ba60-1ba33fef3ee9">
 
