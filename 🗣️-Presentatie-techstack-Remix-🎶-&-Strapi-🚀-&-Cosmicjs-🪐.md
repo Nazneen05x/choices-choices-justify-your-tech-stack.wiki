@@ -1,3 +1,8 @@
+##  🗣️ Feedback 
+
+* 
+* 
+
 ## Presentatie tech stack 👩🏽‍🏫
 
 <img width="700" alt="Scherm­afbeelding 2023-11-11 om 01 53 34" src="https://github.com/Nazneen05x/choices-choices-justify-your-tech-stack/assets/112861261/79a0d82a-eec2-4c93-b4cc-cdd229da7b24">
