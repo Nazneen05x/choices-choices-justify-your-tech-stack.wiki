@@ -1,3 +1,14 @@
+## Ervaring delen met mijn medestudenten 👥
+
+
+<img width="600" alt="Scherm­afbeelding 2023-11-12 om 01 33 19" src="https://github.com/Nazneen05x/choices-choices-justify-your-tech-stack/assets/112861261/b81111b6-3702-487f-83c2-8f1c92ca91a5">
+
+<img width="600" alt="Scherm­afbeelding 2023-11-12 om 01 34 40" src="https://github.com/Nazneen05x/choices-choices-justify-your-tech-stack/assets/112861261/1d1634ad-427f-41f8-b742-9514546d8914">
+
+<img width="600" alt="Scherm­afbeelding 2023-11-12 om 01 00 14" src="https://github.com/Nazneen05x/choices-choices-justify-your-tech-stack/assets/112861261/de487826-3ef7-4655-82bc-b23ebbecfb56">
+
+
+
 ##  🗣️ Feedback 
 
 * **Mijn onderbouwing waarom ik heb gekozen voor het framework Remix was niet zo sterk (goed).** 
